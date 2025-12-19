@@ -1,16 +1,13 @@
-## Hi there 👋
+## 👋 Hi, I’m D. Canton
 
-<!--
-**Canton-UAQ/Canton-UAQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 I'm currently working on the automatic generation of models that learn from data under conditions of uncertainty.
 
-Here are some ideas to get you started:
+🌱 I'm currently learning about probabilistic graphical models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👯 I'm interested in collaborating with researchers and students in the development of algorithms that can be applied to solving problems related to the SDGs and Pronaces-Mexico.
+
+📫 How to contact me: daniel.canton@uaq.mx
+
+😄 Pronouns: él / laabe (Isthmus Zapotec)
+
+⚡ Fun fact: I love Middle-earth.
